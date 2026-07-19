@@ -87,3 +87,4 @@ TraceTax/
     ```
 
 The application will be accessible at `http://localhost:8080` (or the port specified by Vite).
+# Tracetax
