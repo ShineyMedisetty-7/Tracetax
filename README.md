@@ -3,7 +3,7 @@
 TraceTax is a decentralized Web3 application designed to bring unprecedented transparency and accountability to government tax collection and public spending. By leveraging blockchain technology and Decentralized Identifiers (DIDs), TraceTax ensures that tax funds are securely allocated to public projects and disbursed only to verified, legitimate contractors—virtually eliminating corruption and financial leakage.
 
 <p align="center">
-  <img src="assets/benner.png" alt="TraceTax Banner" width="100%" />
+  <img src="assets/banner.png" alt="TraceTax Banner" width="100%" />
 </p>
 
 ## Overview
